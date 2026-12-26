@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><clipPath id="site-icon-tile"><rect width="64" height="64" rx="14"/></clipPath></defs>
+  <g clip-path="url(#site-icon-tile)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#121212"/>
+  <rect x="8" y="51" width="48" height="5" rx="2.500" fill="#ffffff"/>
+  <path d="M12 34h40v15H12z" fill="#ffffff"/>
+  <path d="M20 22h24v12H20z" fill="#ffffff"/>
+  <path d="M12 34h40v4c0 5-6.600 5-6.600 0 0 5-6.700 5-6.700 0 0 5-6.700 5-6.700 0 0 5-6.700 5-6.700 0 0 5-6.700 5-6.700 0 0 5-6.600 5-6.600 0z" fill="#b9b9b6"/>
+  <path d="M30.300 14h3.400v12h-3.400z" fill="#8d8d8a"/>
+  <circle cx="32" cy="12" r="7.500" fill="#f0437f"/>
+  <circle cx="29.600" cy="9.600" r="2.200" fill="#ffc2d6"/>
+</svg>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "Wedding Pin Board",
+  "short_name": "Pin Board",
+  "description": "Pin cakes, flowers, outfits and more to one wedding board, and share it with a code.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "share_target": {
+    "action": "https://wedding-pin-board.ryangano.com/share",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url",
+      "files": [{ "name": "pictures", "accept": ["image/*"] }]
+    }
+  },
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "related_applications": [
+    { "platform": "webapp", "url": "https://wedding-pin-board.ryangano.com/manifest.webmanifest" }
+  ]
+}
